@@ -8,10 +8,12 @@
   "repository": "https://github.com/steveruizok/telestrator",
   "main": "app/background.js",
   "scripts": {
+    "predev": "npx kill-port 8888 9292",
     "dev": "nextron",
     "postinstall": "electron-builder install-app-deps",
-    "build": "nextron build --mac --x64 --arm64",
-    "release": "gh release create v0.3.7 ./dist/*.dmg"
+    "build": "nextron build --win",
+    "build:win": "nextron build --win",
+    "release": "gh release create v0.4.0 ./dist/*.exe"
   },
   "dependencies": {
     "@state-designer/react": "^1.6.1",

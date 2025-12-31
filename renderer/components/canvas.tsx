@@ -72,7 +72,10 @@ const Layout = styled.div`
   grid-auto-rows: auto;
   height: 100%;
   width: 100%;
+  overflow: hidden;
   user-select: none;
+  margin: 0;
+  padding: 0;
 
   & canvas {
     position: absolute;
@@ -81,6 +84,7 @@ const Layout = styled.div`
     width: 100%;
     height: 100%;
     opacity: 1;
+    display: block;
   }
 
   & *[data-cursor="true"] {
@@ -97,4 +101,8 @@ const CanvasContainer = styled.div`
   background-color: transparent;
   position: relative;
   opacity: 0.82;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
 `

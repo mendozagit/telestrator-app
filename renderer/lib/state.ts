@@ -50,7 +50,7 @@ const state = createState({
     hideCursor: false,
     refs: undefined as Refs | undefined,
     color: "52, 205, 239",
-    size: 32,
+    size: 4,
     pressure: true,
     fading: [] as CompleteMark[],
     marks: [] as CompleteMark[],
